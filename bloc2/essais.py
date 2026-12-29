@@ -1,18 +1,17 @@
-#EX1
-prenom = "khadija"
-age=21
-print(prenom,age)
+#EX1 
+nombre= float(input("entre un nombre "))
+if nombre %2==0:
+    print("pair")
+else:
+    print("impair")
+#Ex2
+nombre= float (input("entre un nombre"))
+if nombre %2==0:
+    print("pair")
+else:
+    print("impair")
+note=16
+if note>=10:
+    print("admis")
+elif note>=14:
 
-#EX 2
-print("7"+"3")
-print(int("7")+int("3"))
-print(float("12.5")+1)
-
-#EX 3
-input("enter mon prenom:  ")
-age = int(input("mon age : "))
-print(age)
-#EX 4
-import math
-print(17/5 , 17//5 , 17% 5 )
-print(3**2, math.sqrt (9))
